@@ -11,7 +11,7 @@ By default, the plugin will assign the `administrator` role the appropriate capa
 * `edit_others_theme_projects` - Edit other users' themes.
 * `publish_theme_projects` - Publish new themes.
 * `read_private_theme_projects` - Read/View themes with the private post status.
-* `delete_theme_projects` - Delete your own themes.
+* `delete_theme_projects` - Delete your themes in general.
 * `delete_private_theme_projects` - Delete themes with the private post status.
 * `delete_published_theme_projects` - Delete themes that have been published.
 * `delete_others_theme_projects` - Delete other users' themes.
