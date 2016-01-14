@@ -23,10 +23,10 @@ If a theme integrates with WordPress.org, you may not want to enter some fields 
 * Support URL
 * Translation URL
 
-*Example: You may have a custom support URL and not want to point to the WordPress.og forums.  If that's the case, enter your custom URL.  Else, leave it empty.  The support URL will be point to WordPress.org.*
+*Example: You may have a custom support URL and not want to point to the WordPress.org forums.  If that's the case, enter your custom URL.  Else, leave it empty.  The support URL will be point to WordPress.org.*
 
 ## Downloads and ratings
 
-The theme has built-in features for storing/retreiving downloads and ratings.  However, I thought it best to leave the handling of this to add-on plugins or API integrations.
+The theme has built-in features for storing/retrieving downloads and ratings.  However, I thought it best to leave the handling of this to add-on plugins or API integrations.
 
 Therefore, the WordPress.org feature will pull downloads and ratings from the API.  Otherwise, this feature is not exposed by default.
