@@ -1,8 +1,12 @@
+# Theme Template Tags
+
+`theme` is a post type.  Therefore, any WordPress post template tags will work in addition to the ones listed below.
+
 ## thds_get_theme_id()
 
 Wrapper function for `get_the_ID()`.  Returns the current theme (post) ID in the loop.
 
-	thds_get_theme_id( $theme_id = 0 );
+        thds_get_theme_id( $theme_id = 0 );
 
 ## thds_is_theme()
 
@@ -39,6 +43,18 @@ Checks if the theme is considered a parent theme.  Always `true` unless it's a c
 Checks if the theme is considered a child theme.  Checks if `$post->post_parent` is greater than `0`.
 
 	thds_is_child_theme( $theme_id = 0 );
+
+## thds_is_theme_on_github()
+
+Checks if the theme is hosted on GitHub.  Requires a repo URL to return `true`.
+
+        thds_is_theme_on_github( $theme_id = 0 );
+
+## thds_is_theme_on_bitbucket()
+
+Checks if the theme is hosted on BitBucket.  Requires a repo URL to return `true`.
+
+        thds_is_theme_on_bitbucket( $theme_id = 0 );
 
 ## thds_theme_archive_url()
 
